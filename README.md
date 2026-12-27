@@ -1,10 +1,19 @@
 # APK Maker Mang Awi 🛠
 
-Ubah website / kode HTML jadi aplikasi Android (APK) — langsung dari HP.
+Ubah website / kode HTML jadi aplikasi Android (APK), atau ekstrak APK dari aplikasi yang sudah terinstal — langsung dari HP.
 
 ## Cara kerja (jujur)
 HP tidak bisa compile APK langsung. APK Maker membuatkan **proyek Android lengkap (ZIP)**
 berisi WebView app + workflow GitHub Actions. Upload ke GitHub, Actions yang build jadi APK.
+
+## Fitur v1.1 (baru)
+- 📱 **Pilih Aplikasi Terinstal** — daftar aplikasi di HP (ikon, nama, package, versi, ukuran),
+  ada pencarian 🔍 + opsi tampilkan aplikasi sistem
+- 💾 **Ekstrak APK ke Download** atau 📤 **bagikan langsung** (WA, Telegram, dll)
+- ⚠️ **Peringatan split APK** — aplikasi split ditandai; bisa **Ekstrak Semua Bagian (ZIP)**
+  (base + semua split) karena base.apk saja biasanya nggak bisa diinstall sendiri.
+  Install hasil split pakai installer split (SAI/APKPure) atau `adb install-multiple`
+- Buat backup / pindah HP aplikasi punya sendiri
 
 ## Fitur v1.0
 - Input nama aplikasi, package name, versi
