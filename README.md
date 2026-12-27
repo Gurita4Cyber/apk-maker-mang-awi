@@ -6,7 +6,20 @@ Ubah website / kode HTML jadi aplikasi Android (APK), atau ekstrak APK dari apli
 HP tidak bisa compile APK langsung. APK Maker membuatkan **proyek Android lengkap (ZIP)**
 berisi WebView app + workflow GitHub Actions. Upload ke GitHub, Actions yang build jadi APK.
 
-## Fitur v1.2 (baru)
+## Fitur v1.3 (baru)
+- 🔍 **Perbaikan daftar aplikasi terinstal** — aplikasi yang sebelumnya tidak muncul
+  (mis. X-plore) sekarang terdeteksi: daftar diambil dari `getInstalledPackages`
+  dengan semua flag (termasuk aplikasi **nonaktif/disabled**), ditambah aplikasi
+  launcher, aplikasi **kloning/dual apps & work profile**, dan `<queries>` di manifest
+- 👁 **Default semua aplikasi ditampilkan** (termasuk sistem) — centang
+  "Tampilkan aplikasi sistem" sekarang aktif dari awal; aplikasi sistem yang
+  sudah di-update user tidak lagi ikut tersembunyi
+- 🔎 **Pencarian longgar** — tanda baca/spasi diabaikan, jadi `xplore`, `x-plore`,
+  atau `explore` tetap menemukan X-plore
+- Badge di daftar: `(sistem)`, `(sistem • update user)`, `(nonaktif)`,
+  `(kloning/profil lain)`; judul daftar menampilkan total semua aplikasi
+
+## Fitur v1.2
 - 🔔 **Notifikasi update** — pas aplikasi dibuka, cek GitHub Releases di background;
   kalau ada versi baru, muncul **notifikasi** (minta izin notifikasi di Android 13+)
 - ⬇️ **Download langsung di aplikasi** — tap notifikasi / tombol **Download & Install**
